@@ -3,4 +3,4 @@ on: [push, pull_request, workflow_dispatch]
 
 jobs:
   build:
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@61291c58fd3c982a884f940776b169d1fce14fc8
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@c2ab6a31dcbd7cf5cfe2be6aa1b9301ca5fd62f5
