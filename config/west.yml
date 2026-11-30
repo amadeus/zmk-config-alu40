@@ -3,13 +3,9 @@ manifest:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
   projects:
-    - name: alu40-module
-      url: https://github.com/polarityworks/zmk-config-alu40
-      revision: main
-      clone-depth: 1
     - name: zmk
       remote: zmkfirmware
-      revision: v0.3.0
+      revision: c2ab6a31dcbd7cf5cfe2be6aa1b9301ca5fd62f5
       import: app/west.yml
   self:
     path: config
